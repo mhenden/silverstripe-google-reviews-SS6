@@ -1,6 +1,6 @@
 {
     "name": "anytech/silverstripe-google-reviews",
-    "description": "elemental block for silverstripe 5 to import and display google reviews using the places api v1",
+    "description": "elemental block for silverstripe 6 to import and display google reviews using the places api v1",
     "type": "silverstripe-vendormodule",
     "license": "MIT",
     "authors": [
@@ -10,9 +10,9 @@
         }
     ],
     "require": {
-        "silverstripe/framework": "^5",
-        "dnadesign/silverstripe-elemental": "^5",
-        "silverstripe/crontask": "^3"
+        "silverstripe/framework": "^6",
+        "dnadesign/silverstripe-elemental": "^6",
+        "silverstripe/crontask": "^4"
     },
     "autoload": {
         "psr-4": {
